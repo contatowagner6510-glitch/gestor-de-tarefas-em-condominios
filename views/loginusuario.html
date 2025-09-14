@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site de Condominio">
+  <meta name="keywords" content="Seu Condominio, Condominio, Gestão de Condominio">
+  <meta name="author" content="Wagner Gustavo Ribeiro Batista, wagner.contato6510@gmail.com">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#23235B">
+  <meta http-equiv="content-language" content="pt-BR">
+  <meta property="og:title" content="Seu Condominio, cadastro de tarefas">
+  <meta property="og:description" content="cadastro de tarefas do seu Condominio">
+  <meta property="og:image" content="https://seudominio.com/imagem-condominio.jpg">
+  <meta property="og:url" content="https://seudominio.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Seu Condominio">
+
+   
+    <title>tela de login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="../views/assets/style.css">
+
+</head>
+
+<body>
+
+   <main>
+
+  
+    <header>
+        <div class="hamburguer">
+            
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <img class="logo" src="../views/public/img/logo.png" alt="logo" width="150" height="100">
+
+        <a href="cadusuario.html">Cadastrar</a>
+        
+        
+        </div>
+
+        
+
+    </header>
+    <h1>LOGIN</h1>
+
+
+ <!-- FORMULARIO LOGIN -->
+
+    <form class= "formulario"method="post" action="../controllers/log_controller.php" name="login">
+        <div class="mb-3">
+
+            <label for="exampleInputEmail1" class="form-label">Endereço de Email</label>
+            <input type="email" class="form-control" name="email" id="exampleInputEmail1" aria-describedby="emailHelp">
+
+        </div>
+
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Senha</label>
+            <input type="password" class="form-control" name="senha" id="exampleInputPassword1">
+        </div>
+
+        
+
+<!-- só pra não parar na tela de login, depois tire o a-href -->
+        <button type="submit" class="btn btn-primary" >Entrar</a></button>
+    </form>
+
+
+ </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

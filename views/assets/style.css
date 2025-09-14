@@ -1,0 +1,153 @@
+/* TELA DE CADASTRO */
+
+:root{
+    --primary-color: #0076ba;
+    --secondary-color: #d8e9e6;
+    --background-color: #cadce0;
+    --text-color: #248dd7;
+    --dark-color: #211915;
+    --light-color: #ffffff;
+    --font-family: Arial, sans-serif;
+}
+main {
+    margin-top: 100px; 
+    background-color: var(--background-color);
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color : var(--text-color);
+    text-align:center;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    position: fixed;     /* fixa no topo */
+    top: 0;              /* encosta no topo */
+    left: 0;             /* encosta na esquerda */
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;       /* fica por cima do conteúdo */
+}
+
+.logo{
+    padding-left: 20px;
+}
+.hamburguer{
+    width: 80px;
+    height: 70px;
+    background-color: none;
+    margin: 6px 0;
+    padding-left: 20px;
+    cursor: pointer;
+    
+}
+.bar{
+    background-color:var(--light-color);
+    width: 75%;
+    height:10px;
+    border-radius: 35%;
+    margin-top: 5px;
+}
+
+.dropdown{
+
+    
+    padding-right: 20px;
+}
+
+.btn btn-secondary dropdown-toggle{
+    background-color: var(--secondary-color);
+    
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: auto;
+    padding-right: 20px;
+}
+
+.formulario{
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--light-color);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ACCORDION */
+
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 200px;
+  text-align: left;
+  border: 1px solid var(--dark-color);
+  border-radius: 10;
+  outline: none;
+  transition: 0.4s;
+  
+  
+    
+}
+
+#button.accordion{
+    margin-left: 1250px;
+    margin-bottom: 20px;
+}
+
+#tarefas-accordion.accordion{
+    margin: auto;
+    width: 800px;
+}
+
+
+
+.panel {
+  padding: 0 18px;
+  
+  display: none;
+  overflow: hidden;
+}
+
+.formulario-cadastro{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--light-color);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    text-align: left;
+    border: 2px solid var(--dark-color);
+}
+.doble{
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#id-tarefa{
+    grid-area: span 2 / span 2;
+}
+
+.botoes{
+    display: flex;
+    margin-left: 614px;
+    gap: 10px;
+}
